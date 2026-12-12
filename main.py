@@ -1,3 +1,5 @@
+"""Writes one loading screen tip for surviving everyday adult life."""
+
 import os
 
 TIP = "Tip: Splurge on trash bags; the cheap ones make you carry soup down the driveway by hand."
